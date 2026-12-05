@@ -1,0 +1,134 @@
+{
+  "experiment": "Untimely response prediction",
+  "positive_class": "No (untimely)",
+  "negative_class": "Yes (timely)",
+  "target_is_legal_violation": false,
+  "total_records": 667140,
+  "unique_received_dates": 31,
+  "date_range": [
+    "2026-08-01",
+    "2026-08-31"
+  ],
+  "split": {
+    "method": "whole-calendar-date chronological 70/15/15",
+    "train_rows": 467274,
+    "validation_rows": 103969,
+    "test_rows": 95897,
+    "train_dates": [
+      "2026-08-01",
+      "2026-08-21"
+    ],
+    "validation_dates": [
+      "2026-08-22",
+      "2026-08-26"
+    ],
+    "test_dates": [
+      "2026-08-27",
+      "2026-08-31"
+    ],
+    "test_untimely_support": 84
+  },
+  "baseline": {
+    "accuracy": 0.9991240601895784,
+    "balanced_accuracy": 0.5,
+    "untimely_recall": 0.0
+  },
+  "lightgbm_default_threshold": {
+    "threshold": 0.5,
+    "accuracy": 0.9152006840672805,
+    "balanced_accuracy": 0.5531561230631294,
+    "untimely_precision": 0.0019801980198019802,
+    "untimely_recall": 0.19047619047619047,
+    "untimely_f1": 0.0039196472317491425,
+    "roc_auc_untimely": 0.27489708375391947,
+    "pr_auc_untimely": 0.004398062813051929,
+    "confusion_matrix_labels_0_yes_1_no": [
+      [
+        87749,
+        8064
+      ],
+      [
+        68,
+        16
+      ]
+    ],
+    "tn": 87749,
+    "fp": 8064,
+    "fn": 68,
+    "tp": 16
+  },
+  "lightgbm_selected_threshold": {
+    "threshold": 0.01,
+    "accuracy": 0.1863249111025371,
+    "balanced_accuracy": 0.24787035559843007,
+    "untimely_precision": 0.00033334615433926944,
+    "untimely_recall": 0.30952380952380953,
+    "untimely_f1": 0.0006659750771634584,
+    "roc_auc_untimely": 0.27489708375391947,
+    "pr_auc_untimely": 0.004398062813051929,
+    "confusion_matrix_labels_0_yes_1_no": [
+      [
+        17842,
+        77971
+      ],
+      [
+        58,
+        26
+      ]
+    ],
+    "tn": 17842,
+    "fp": 77971,
+    "fn": 58,
+    "tp": 26
+  },
+  "validation_threshold_selection": {
+    "threshold": 0.01,
+    "precision": 0.0012000840058804115,
+    "recall": 0.3418803418803419,
+    "f1": 0.002391772303276728
+  },
+  "best_iteration": 2,
+  "model_file": "artifacts\\models\\untimely_response_lightgbm.joblib",
+  "feature_importance": [
+    {
+      "feature": "received_day_of_week",
+      "importance": 29
+    },
+    {
+      "feature": "sub_issue",
+      "importance": 12
+    },
+    {
+      "feature": "company",
+      "importance": 4
+    },
+    {
+      "feature": "sub_product",
+      "importance": 3
+    },
+    {
+      "feature": "issue",
+      "importance": 3
+    },
+    {
+      "feature": "submitted_via",
+      "importance": 1
+    },
+    {
+      "feature": "product",
+      "importance": 0
+    },
+    {
+      "feature": "state",
+      "importance": 0
+    },
+    {
+      "feature": "received_year",
+      "importance": 0
+    },
+    {
+      "feature": "received_month",
+      "importance": 0
+    }
+  ]
+}

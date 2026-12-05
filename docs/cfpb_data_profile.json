@@ -1,0 +1,230 @@
+{
+  "generated_at": "2026-11-27T18:55:11",
+  "source_archive": "data\\raw\\cfpb_archive\\cfpb_august_2026.zip",
+  "source_file": "data\\raw\\cfpb_archive\\august_2026\\CCDB_Export_21_August_2026.csv",
+  "source_file_bytes": 177212547,
+  "row_count": 667140,
+  "column_count": 16,
+  "columns": [
+    "Date received",
+    "Product",
+    "Sub-product",
+    "Issue",
+    "Sub-issue",
+    "Consumer complaint narrative",
+    "Company public response",
+    "Company",
+    "State",
+    "ZIP code",
+    "Tags",
+    "Submitted via",
+    "Date sent to company",
+    "Company response to consumer",
+    "Timely response?",
+    "Complaint ID"
+  ],
+  "column_profile": [
+    {
+      "column": "Date received",
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "sample_values": [
+        "2026-08-18",
+        "2026-08-21",
+        "2026-08-19",
+        "2026-08-22",
+        "2026-08-24"
+      ]
+    },
+    {
+      "column": "Product",
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "sample_values": [
+        "Debt collection",
+        "Credit reporting or other personal consumer reports",
+        "Student loan",
+        "Money transfer, virtual currency, or money service",
+        "Credit card"
+      ]
+    },
+    {
+      "column": "Sub-product",
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "sample_values": [
+        "Credit reporting",
+        "Checking account",
+        "Credit repair services",
+        "Other personal consumer report",
+        "Other banking product or service"
+      ]
+    },
+    {
+      "column": "Issue",
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "sample_values": [
+        "Communication tactics",
+        "Problem with a company's investigation into an existing problem",
+        "Incorrect information on your report",
+        "Improper use of your report",
+        "Attempts to collect debt not owed"
+      ]
+    },
+    {
+      "column": "Sub-issue",
+      "missing_count": 6651,
+      "missing_percent": 1.0,
+      "sample_values": [
+        "Account information incorrect",
+        "Reporting company used your report improperly",
+        "Investigation took more than 30 days",
+        "Information belongs to someone else",
+        "Information is missing that should be on the report"
+      ]
+    },
+    {
+      "column": "Consumer complaint narrative",
+      "missing_count": 667139,
+      "missing_percent": 100.0,
+      "sample_values": [
+        "[redacted]"
+      ]
+    },
+    {
+      "column": "Company public response",
+      "missing_count": 544042,
+      "missing_percent": 81.55,
+      "sample_values": [
+        "Company believes it acted appropriately as authorized by contract or law",
+        "Company has responded to the consumer and the CFPB and chooses not to provide a public response",
+        "Company believes complaint is the result of an isolated error",
+        "Company believes the complaint is the result of a misunderstanding",
+        "Company believes the complaint provided an opportunity to answer consumer's questions"
+      ]
+    },
+    {
+      "column": "Company",
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "sample_values": [
+        "Experian Information Solutions Inc.",
+        "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+        "EQUIFAX, INC.",
+        "BANK OF AMERICA, NATIONAL ASSOCIATION",
+        "Paypal Holdings, Inc"
+      ]
+    },
+    {
+      "column": "State",
+      "missing_count": 531,
+      "missing_percent": 0.08,
+      "sample_values": [
+        "TX",
+        "FL",
+        "MS",
+        "WA",
+        "MA"
+      ]
+    },
+    {
+      "column": "ZIP code",
+      "missing_count": 588,
+      "missing_percent": 0.09,
+      "sample_values": [
+        "[redacted]"
+      ]
+    },
+    {
+      "column": "Tags",
+      "missing_count": 653242,
+      "missing_percent": 97.92,
+      "sample_values": [
+        "Older American",
+        "Servicemember",
+        "Older American, Servicemember"
+      ]
+    },
+    {
+      "column": "Submitted via",
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "sample_values": [
+        "Web",
+        "Referral",
+        "Postal mail",
+        "Phone"
+      ]
+    },
+    {
+      "column": "Date sent to company",
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "sample_values": [
+        "2026-08-14",
+        "2026-08-06",
+        "2026-08-02",
+        "2026-08-05",
+        "2026-08-01"
+      ]
+    },
+    {
+      "column": "Company response to consumer",
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "sample_values": [
+        "Closed with explanation",
+        "Closed with non-monetary relief",
+        "In progress",
+        "Closed with monetary relief",
+        "Untimely response"
+      ]
+    },
+    {
+      "column": "Timely response?",
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "sample_values": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "column": "Complaint ID",
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "sample_values": [
+        "[redacted]"
+      ]
+    }
+  ],
+  "possible_id_fields": [
+    {
+      "column": "Complaint ID",
+      "distinct_non_null": 667140,
+      "non_empty_rows": 667140,
+      "possible_duplicates": 0
+    }
+  ],
+  "date_related_fields": [
+    "Date received",
+    "Company public response",
+    "Date sent to company",
+    "Company response to consumer",
+    "Timely response?"
+  ],
+  "possible_target_fields_for_review": [
+    "Consumer complaint narrative",
+    "Company public response",
+    "Company response to consumer",
+    "Timely response?"
+  ],
+  "fields_requiring_leakage_review": [
+    "Date sent to company",
+    "Company response to consumer",
+    "Timely response?"
+  ],
+  "prepared_parquet": "data\\processed\\cfpb_august_2026.parquet",
+  "prepared_parquet_bytes": 5787799
+}

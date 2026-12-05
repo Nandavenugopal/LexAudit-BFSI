@@ -1,0 +1,761 @@
+{
+  "source_archive": "data\\raw\\cfpb_archive\\complaints.csv.zip",
+  "parquet_directory": "data\\processed\\cfpb_full",
+  "total_rows": 19495305,
+  "unique_complaint_ids": 19495305,
+  "duplicate_complaint_id_rows": 0,
+  "earliest_date_received": "2011-12-01 00:00:00",
+  "latest_date_received": "2026-11-27 00:00:00",
+  "invalid_received_dates": 0,
+  "missing_complaint_ids": 0,
+  "missing_values": {
+    "date_received": 0,
+    "product": 0,
+    "sub_product": 235275,
+    "issue": 6,
+    "sub_issue": 953592,
+    "company_public_response": 8707392,
+    "company": 0,
+    "state": 64098,
+    "zip_code": 3977,
+    "tags": 18652126,
+    "submitted_via": 0,
+    "date_sent_to_company": 0,
+    "company_response_to_consumer": 21,
+    "timely_response": 0,
+    "complaint_id": 0
+  },
+  "timely_response_distribution": [
+    {
+      "value": "Yes",
+      "records": 19380199
+    },
+    {
+      "value": "No",
+      "records": 115106
+    }
+  ],
+  "monthly_complaint_counts": [
+    {
+      "month": "2011-12",
+      "complaints": 2536
+    },
+    {
+      "month": "2012-01",
+      "complaints": 3230
+    },
+    {
+      "month": "2012-02",
+      "complaints": 3509
+    },
+    {
+      "month": "2012-03",
+      "complaints": 6229
+    },
+    {
+      "month": "2012-04",
+      "complaints": 5703
+    },
+    {
+      "month": "2012-05",
+      "complaints": 7614
+    },
+    {
+      "month": "2012-06",
+      "complaints": 7841
+    },
+    {
+      "month": "2012-07",
+      "complaints": 6755
+    },
+    {
+      "month": "2012-08",
+      "complaints": 6877
+    },
+    {
+      "month": "2012-09",
+      "complaints": 5492
+    },
+    {
+      "month": "2012-10",
+      "complaints": 6741
+    },
+    {
+      "month": "2012-11",
+      "complaints": 6139
+    },
+    {
+      "month": "2012-12",
+      "complaints": 6238
+    },
+    {
+      "month": "2013-01",
+      "complaints": 9741
+    },
+    {
+      "month": "2013-02",
+      "complaints": 8349
+    },
+    {
+      "month": "2013-03",
+      "complaints": 8785
+    },
+    {
+      "month": "2013-04",
+      "complaints": 8632
+    },
+    {
+      "month": "2013-05",
+      "complaints": 8170
+    },
+    {
+      "month": "2013-06",
+      "complaints": 8035
+    },
+    {
+      "month": "2013-07",
+      "complaints": 9270
+    },
+    {
+      "month": "2013-08",
+      "complaints": 9564
+    },
+    {
+      "month": "2013-09",
+      "complaints": 9636
+    },
+    {
+      "month": "2013-10",
+      "complaints": 9240
+    },
+    {
+      "month": "2013-11",
+      "complaints": 9318
+    },
+    {
+      "month": "2013-12",
+      "complaints": 9474
+    },
+    {
+      "month": "2014-01",
+      "complaints": 12615
+    },
+    {
+      "month": "2014-02",
+      "complaints": 13046
+    },
+    {
+      "month": "2014-03",
+      "complaints": 13940
+    },
+    {
+      "month": "2014-04",
+      "complaints": 13834
+    },
+    {
+      "month": "2014-05",
+      "complaints": 12158
+    },
+    {
+      "month": "2014-06",
+      "complaints": 12508
+    },
+    {
+      "month": "2014-07",
+      "complaints": 13402
+    },
+    {
+      "month": "2014-08",
+      "complaints": 13169
+    },
+    {
+      "month": "2014-09",
+      "complaints": 12454
+    },
+    {
+      "month": "2014-10",
+      "complaints": 12882
+    },
+    {
+      "month": "2014-11",
+      "complaints": 11242
+    },
+    {
+      "month": "2014-12",
+      "complaints": 11658
+    },
+    {
+      "month": "2015-01",
+      "complaints": 12608
+    },
+    {
+      "month": "2015-02",
+      "complaints": 12656
+    },
+    {
+      "month": "2015-03",
+      "complaints": 14489
+    },
+    {
+      "month": "2015-04",
+      "complaints": 13729
+    },
+    {
+      "month": "2015-05",
+      "complaints": 13671
+    },
+    {
+      "month": "2015-06",
+      "complaints": 14502
+    },
+    {
+      "month": "2015-07",
+      "complaints": 15895
+    },
+    {
+      "month": "2015-08",
+      "complaints": 15756
+    },
+    {
+      "month": "2015-09",
+      "complaints": 14320
+    },
+    {
+      "month": "2015-10",
+      "complaints": 14879
+    },
+    {
+      "month": "2015-11",
+      "complaints": 12890
+    },
+    {
+      "month": "2015-12",
+      "complaints": 12877
+    },
+    {
+      "month": "2016-01",
+      "complaints": 13827
+    },
+    {
+      "month": "2016-02",
+      "complaints": 14131
+    },
+    {
+      "month": "2016-03",
+      "complaints": 16599
+    },
+    {
+      "month": "2016-04",
+      "complaints": 15595
+    },
+    {
+      "month": "2016-05",
+      "complaints": 15510
+    },
+    {
+      "month": "2016-06",
+      "complaints": 16054
+    },
+    {
+      "month": "2016-07",
+      "complaints": 16032
+    },
+    {
+      "month": "2016-08",
+      "complaints": 17678
+    },
+    {
+      "month": "2016-09",
+      "complaints": 17559
+    },
+    {
+      "month": "2016-10",
+      "complaints": 17788
+    },
+    {
+      "month": "2016-11",
+      "complaints": 15194
+    },
+    {
+      "month": "2016-12",
+      "complaints": 15325
+    },
+    {
+      "month": "2017-01",
+      "complaints": 20988
+    },
+    {
+      "month": "2017-02",
+      "complaints": 18078
+    },
+    {
+      "month": "2017-03",
+      "complaints": 19740
+    },
+    {
+      "month": "2017-04",
+      "complaints": 18533
+    },
+    {
+      "month": "2017-05",
+      "complaints": 19278
+    },
+    {
+      "month": "2017-06",
+      "complaints": 18546
+    },
+    {
+      "month": "2017-07",
+      "complaints": 20418
+    },
+    {
+      "month": "2017-08",
+      "complaints": 21381
+    },
+    {
+      "month": "2017-09",
+      "complaints": 27336
+    },
+    {
+      "month": "2017-10",
+      "complaints": 20444
+    },
+    {
+      "month": "2017-11",
+      "complaints": 18980
+    },
+    {
+      "month": "2017-12",
+      "complaints": 19023
+    },
+    {
+      "month": "2018-01",
+      "complaints": 23633
+    },
+    {
+      "month": "2018-02",
+      "complaints": 21959
+    },
+    {
+      "month": "2018-03",
+      "complaints": 23620
+    },
+    {
+      "month": "2018-04",
+      "complaints": 24313
+    },
+    {
+      "month": "2018-05",
+      "complaints": 22321
+    },
+    {
+      "month": "2018-06",
+      "complaints": 20092
+    },
+    {
+      "month": "2018-07",
+      "complaints": 20945
+    },
+    {
+      "month": "2018-08",
+      "complaints": 21710
+    },
+    {
+      "month": "2018-09",
+      "complaints": 19064
+    },
+    {
+      "month": "2018-10",
+      "complaints": 21883
+    },
+    {
+      "month": "2018-11",
+      "complaints": 19046
+    },
+    {
+      "month": "2018-12",
+      "complaints": 18544
+    },
+    {
+      "month": "2019-01",
+      "complaints": 18926
+    },
+    {
+      "month": "2019-02",
+      "complaints": 20194
+    },
+    {
+      "month": "2019-03",
+      "complaints": 23400
+    },
+    {
+      "month": "2019-04",
+      "complaints": 22905
+    },
+    {
+      "month": "2019-05",
+      "complaints": 23841
+    },
+    {
+      "month": "2019-06",
+      "complaints": 23335
+    },
+    {
+      "month": "2019-07",
+      "complaints": 25070
+    },
+    {
+      "month": "2019-08",
+      "complaints": 26042
+    },
+    {
+      "month": "2019-09",
+      "complaints": 23565
+    },
+    {
+      "month": "2019-10",
+      "complaints": 25624
+    },
+    {
+      "month": "2019-11",
+      "complaints": 22641
+    },
+    {
+      "month": "2019-12",
+      "complaints": 21696
+    },
+    {
+      "month": "2020-01",
+      "complaints": 26394
+    },
+    {
+      "month": "2020-02",
+      "complaints": 25079
+    },
+    {
+      "month": "2020-03",
+      "complaints": 29480
+    },
+    {
+      "month": "2020-04",
+      "complaints": 34794
+    },
+    {
+      "month": "2020-05",
+      "complaints": 36987
+    },
+    {
+      "month": "2020-06",
+      "complaints": 37888
+    },
+    {
+      "month": "2020-07",
+      "complaints": 40639
+    },
+    {
+      "month": "2020-08",
+      "complaints": 39187
+    },
+    {
+      "month": "2020-09",
+      "complaints": 39874
+    },
+    {
+      "month": "2020-10",
+      "complaints": 43975
+    },
+    {
+      "month": "2020-11",
+      "complaints": 41540
+    },
+    {
+      "month": "2020-12",
+      "complaints": 48375
+    },
+    {
+      "month": "2021-01",
+      "complaints": 42475
+    },
+    {
+      "month": "2021-02",
+      "complaints": 33262
+    },
+    {
+      "month": "2021-03",
+      "complaints": 41172
+    },
+    {
+      "month": "2021-04",
+      "complaints": 39665
+    },
+    {
+      "month": "2021-05",
+      "complaints": 41313
+    },
+    {
+      "month": "2021-06",
+      "complaints": 45732
+    },
+    {
+      "month": "2021-07",
+      "complaints": 45075
+    },
+    {
+      "month": "2021-08",
+      "complaints": 42584
+    },
+    {
+      "month": "2021-09",
+      "complaints": 40371
+    },
+    {
+      "month": "2021-10",
+      "complaints": 39295
+    },
+    {
+      "month": "2021-11",
+      "complaints": 39069
+    },
+    {
+      "month": "2021-12",
+      "complaints": 45927
+    },
+    {
+      "month": "2022-01",
+      "complaints": 53229
+    },
+    {
+      "month": "2022-02",
+      "complaints": 53185
+    },
+    {
+      "month": "2022-03",
+      "complaints": 61896
+    },
+    {
+      "month": "2022-04",
+      "complaints": 72243
+    },
+    {
+      "month": "2022-05",
+      "complaints": 60376
+    },
+    {
+      "month": "2022-06",
+      "complaints": 61869
+    },
+    {
+      "month": "2022-07",
+      "complaints": 64438
+    },
+    {
+      "month": "2022-08",
+      "complaints": 69257
+    },
+    {
+      "month": "2022-09",
+      "complaints": 65777
+    },
+    {
+      "month": "2022-10",
+      "complaints": 75791
+    },
+    {
+      "month": "2022-11",
+      "complaints": 77038
+    },
+    {
+      "month": "2022-12",
+      "complaints": 85146
+    },
+    {
+      "month": "2023-01",
+      "complaints": 93933
+    },
+    {
+      "month": "2023-02",
+      "complaints": 86539
+    },
+    {
+      "month": "2023-03",
+      "complaints": 110635
+    },
+    {
+      "month": "2023-04",
+      "complaints": 97084
+    },
+    {
+      "month": "2023-05",
+      "complaints": 106211
+    },
+    {
+      "month": "2023-06",
+      "complaints": 104424
+    },
+    {
+      "month": "2023-07",
+      "complaints": 106772
+    },
+    {
+      "month": "2023-08",
+      "complaints": 119711
+    },
+    {
+      "month": "2023-09",
+      "complaints": 112887
+    },
+    {
+      "month": "2023-10",
+      "complaints": 117419
+    },
+    {
+      "month": "2023-11",
+      "complaints": 113362
+    },
+    {
+      "month": "2023-12",
+      "complaints": 123064
+    },
+    {
+      "month": "2024-01",
+      "complaints": 143364
+    },
+    {
+      "month": "2024-02",
+      "complaints": 157614
+    },
+    {
+      "month": "2024-03",
+      "complaints": 177815
+    },
+    {
+      "month": "2024-04",
+      "complaints": 191118
+    },
+    {
+      "month": "2024-05",
+      "complaints": 211959
+    },
+    {
+      "month": "2024-06",
+      "complaints": 204165
+    },
+    {
+      "month": "2024-07",
+      "complaints": 232650
+    },
+    {
+      "month": "2024-08",
+      "complaints": 263816
+    },
+    {
+      "month": "2024-09",
+      "complaints": 264821
+    },
+    {
+      "month": "2024-10",
+      "complaints": 295871
+    },
+    {
+      "month": "2024-11",
+      "complaints": 287077
+    },
+    {
+      "month": "2024-12",
+      "complaints": 303981
+    },
+    {
+      "month": "2025-01",
+      "complaints": 475783
+    },
+    {
+      "month": "2025-02",
+      "complaints": 335235
+    },
+    {
+      "month": "2025-03",
+      "complaints": 396973
+    },
+    {
+      "month": "2025-04",
+      "complaints": 406099
+    },
+    {
+      "month": "2025-05",
+      "complaints": 415181
+    },
+    {
+      "month": "2025-06",
+      "complaints": 412159
+    },
+    {
+      "month": "2025-07",
+      "complaints": 473180
+    },
+    {
+      "month": "2025-08",
+      "complaints": 495566
+    },
+    {
+      "month": "2025-09",
+      "complaints": 503847
+    },
+    {
+      "month": "2025-10",
+      "complaints": 519780
+    },
+    {
+      "month": "2025-11",
+      "complaints": 496652
+    },
+    {
+      "month": "2025-12",
+      "complaints": 512468
+    },
+    {
+      "month": "2026-01",
+      "complaints": 541252
+    },
+    {
+      "month": "2026-02",
+      "complaints": 497117
+    },
+    {
+      "month": "2026-03",
+      "complaints": 614956
+    },
+    {
+      "month": "2026-04",
+      "complaints": 618307
+    },
+    {
+      "month": "2026-05",
+      "complaints": 619977
+    },
+    {
+      "month": "2026-06",
+      "complaints": 620897
+    },
+    {
+      "month": "2026-07",
+      "complaints": 670127
+    },
+    {
+      "month": "2026-08",
+      "complaints": 637695
+    },
+    {
+      "month": "2026-09",
+      "complaints": 658052
+    },
+    {
+      "month": "2026-10",
+      "complaints": 762457
+    },
+    {
+      "month": "2026-11",
+      "complaints": 572152
+    }
+  ],
+  "chunk_count": 98
+}

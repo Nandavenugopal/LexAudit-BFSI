@@ -1,0 +1,646 @@
+{
+  "generated_at": "2026-11-27T19:00:26",
+  "source": "data\\processed\\cfpb_august_2026.parquet",
+  "total_rows": 667140,
+  "date_min": "2026-08-01",
+  "date_max": "2026-08-31",
+  "invalid_received_dates": 0,
+  "complaint_id_rows": 667140,
+  "distinct_complaint_ids": 667140,
+  "missing_complaint_ids": 0,
+  "narratives_available": 1,
+  "narratives_missing": 667139,
+  "target_distribution": [
+    {
+      "label": "Yes",
+      "records": 665937
+    },
+    {
+      "label": "No",
+      "records": 1203
+    }
+  ],
+  "response_outcome_distribution": [
+    {
+      "response_outcome": "In progress",
+      "records": 370160
+    },
+    {
+      "response_outcome": "Closed with explanation",
+      "records": 221819
+    },
+    {
+      "response_outcome": "Closed with non-monetary relief",
+      "records": 72473
+    },
+    {
+      "response_outcome": "Closed with monetary relief",
+      "records": 1710
+    },
+    {
+      "response_outcome": "Untimely response",
+      "records": 978
+    }
+  ],
+  "category_analysis": {
+    "Product": {
+      "distinct_values": 11,
+      "top_categories": [
+        {
+          "category": "Credit reporting or other personal consumer reports",
+          "records": 619520
+        },
+        {
+          "category": "Debt collection",
+          "records": 20398
+        },
+        {
+          "category": "Credit card",
+          "records": 7996
+        },
+        {
+          "category": "Checking or savings account",
+          "records": 7552
+        },
+        {
+          "category": "Money transfer, virtual currency, or money service",
+          "records": 3093
+        },
+        {
+          "category": "Mortgage",
+          "records": 2714
+        },
+        {
+          "category": "Vehicle loan or lease",
+          "records": 2001
+        },
+        {
+          "category": "Payday loan, title loan, personal loan, or advance loan",
+          "records": 1654
+        },
+        {
+          "category": "Student loan",
+          "records": 1407
+        },
+        {
+          "category": "Prepaid card",
+          "records": 491
+        },
+        {
+          "category": "Debt or credit management",
+          "records": 314
+        }
+      ]
+    },
+    "Sub-product": {
+      "distinct_values": 54,
+      "top_categories": [
+        {
+          "category": "Credit reporting",
+          "records": 617822
+        },
+        {
+          "category": "I do not know",
+          "records": 12613
+        },
+        {
+          "category": "General-purpose credit card or charge card",
+          "records": 7017
+        },
+        {
+          "category": "Checking account",
+          "records": 6339
+        },
+        {
+          "category": "Credit card debt",
+          "records": 2649
+        },
+        {
+          "category": "Other debt",
+          "records": 2214
+        },
+        {
+          "category": "Loan",
+          "records": 1745
+        },
+        {
+          "category": "Other personal consumer report",
+          "records": 1698
+        },
+        {
+          "category": "Mobile or digital wallet",
+          "records": 1629
+        },
+        {
+          "category": "Conventional home mortgage",
+          "records": 1384
+        },
+        {
+          "category": "Federal student loan servicing",
+          "records": 1124
+        },
+        {
+          "category": "Installment loan",
+          "records": 1078
+        },
+        {
+          "category": "Store credit card",
+          "records": 979
+        },
+        {
+          "category": "Telecommunications debt",
+          "records": 888
+        },
+        {
+          "category": "Rental debt",
+          "records": 795
+        },
+        {
+          "category": "Domestic (US) money transfer",
+          "records": 662
+        },
+        {
+          "category": "FHA mortgage",
+          "records": 661
+        },
+        {
+          "category": "Other banking product or service",
+          "records": 573
+        },
+        {
+          "category": "Medical debt",
+          "records": 561
+        },
+        {
+          "category": "Savings account",
+          "records": 543
+        },
+        {
+          "category": "Virtual currency",
+          "records": 403
+        },
+        {
+          "category": "Auto debt",
+          "records": 364
+        },
+        {
+          "category": "VA mortgage",
+          "records": 304
+        },
+        {
+          "category": "Private student loan",
+          "records": 283
+        },
+        {
+          "category": "General-purpose prepaid card",
+          "records": 259
+        }
+      ]
+    },
+    "Issue": {
+      "distinct_values": 84,
+      "top_categories": [
+        {
+          "category": "Incorrect information on your report",
+          "records": 374109
+        },
+        {
+          "category": "Problem with a company's investigation into an existing problem",
+          "records": 126539
+        },
+        {
+          "category": "Improper use of your report",
+          "records": 115528
+        },
+        {
+          "category": "Attempts to collect debt not owed",
+          "records": 10439
+        },
+        {
+          "category": "Managing an account",
+          "records": 4555
+        },
+        {
+          "category": "Written notification about debt",
+          "records": 3601
+        },
+        {
+          "category": "Took or threatened to take negative or legal action",
+          "records": 3105
+        },
+        {
+          "category": "Problem with a purchase shown on your statement",
+          "records": 2724
+        },
+        {
+          "category": "False statements or representation",
+          "records": 2058
+        },
+        {
+          "category": "Unable to get your credit report or credit score",
+          "records": 1940
+        },
+        {
+          "category": "Problem with fraud alerts or security freezes",
+          "records": 1676
+        },
+        {
+          "category": "Trouble during payment process",
+          "records": 1306
+        },
+        {
+          "category": "Problem with a lender or other company charging your account",
+          "records": 1022
+        },
+        {
+          "category": "Other features, terms, or problems",
+          "records": 976
+        },
+        {
+          "category": "Getting a credit card",
+          "records": 947
+        },
+        {
+          "category": "Closing an account",
+          "records": 934
+        },
+        {
+          "category": "Fees or interest",
+          "records": 899
+        },
+        {
+          "category": "Dealing with your lender or servicer",
+          "records": 893
+        },
+        {
+          "category": "Struggling to pay mortgage",
+          "records": 877
+        },
+        {
+          "category": "Fraud or scam",
+          "records": 832
+        },
+        {
+          "category": "Credit monitoring or identity theft protection services",
+          "records": 806
+        },
+        {
+          "category": "Problem when making payments",
+          "records": 677
+        },
+        {
+          "category": "Communication tactics",
+          "records": 624
+        },
+        {
+          "category": "Managing the loan or lease",
+          "records": 600
+        },
+        {
+          "category": "Unauthorized transactions or other transaction problem",
+          "records": 599
+        }
+      ]
+    },
+    "Sub-issue": {
+      "distinct_values": 206,
+      "top_categories": [
+        {
+          "category": "Information belongs to someone else",
+          "records": 241466
+        },
+        {
+          "category": "Reporting company used your report improperly",
+          "records": 93036
+        },
+        {
+          "category": "Account information incorrect",
+          "records": 82187
+        },
+        {
+          "category": "Investigation took more than 30 days",
+          "records": 63498
+        },
+        {
+          "category": "Their investigation did not fix an error on your report",
+          "records": 56858
+        },
+        {
+          "category": "Account status incorrect",
+          "records": 30660
+        },
+        {
+          "category": "Credit inquiries on your report that you don't recognize",
+          "records": 22139
+        },
+        {
+          "category": "Personal information incorrect",
+          "records": 13235
+        },
+        {
+          "category": "Debt is not yours",
+          "records": 7756
+        },
+        {
+          "category": "[MISSING]",
+          "records": 6651
+        },
+        {
+          "category": "Was not notified of investigation status or results",
+          "records": 3770
+        },
+        {
+          "category": "Information is missing that should be on the report",
+          "records": 3277
+        },
+        {
+          "category": "Threatened or suggested your credit would be damaged",
+          "records": 2758
+        },
+        {
+          "category": "Didn't receive enough information to verify debt",
+          "records": 2598
+        },
+        {
+          "category": "Credit card company isn't resolving a dispute about a purchase on your statement",
+          "records": 2116
+        },
+        {
+          "category": "Attempted to collect wrong amount",
+          "records": 1947
+        },
+        {
+          "category": "Debt was result of identity theft",
+          "records": 1939
+        },
+        {
+          "category": "Other problem getting your report or credit score",
+          "records": 1801
+        },
+        {
+          "category": "Public record information inaccurate",
+          "records": 1679
+        },
+        {
+          "category": "Problem with personal statement of dispute",
+          "records": 1515
+        },
+        {
+          "category": "Deposits and withdrawals",
+          "records": 1509
+        },
+        {
+          "category": "Old information reappears or never goes away",
+          "records": 1323
+        },
+        {
+          "category": "Problem using a debit or ATM card",
+          "records": 1275
+        },
+        {
+          "category": "Difficulty submitting a dispute or getting information about a dispute over the phone",
+          "records": 1197
+        },
+        {
+          "category": "Company closed your account",
+          "records": 861
+        }
+      ]
+    },
+    "State": {
+      "distinct_values": 61,
+      "top_categories": [
+        {
+          "category": "TX",
+          "records": 109165
+        },
+        {
+          "category": "FL",
+          "records": 96925
+        },
+        {
+          "category": "CA",
+          "records": 60691
+        },
+        {
+          "category": "GA",
+          "records": 48179
+        },
+        {
+          "category": "NY",
+          "records": 33514
+        },
+        {
+          "category": "IL",
+          "records": 27218
+        },
+        {
+          "category": "NC",
+          "records": 24087
+        },
+        {
+          "category": "MS",
+          "records": 21894
+        },
+        {
+          "category": "PA",
+          "records": 21410
+        },
+        {
+          "category": "AL",
+          "records": 21047
+        },
+        {
+          "category": "NJ",
+          "records": 19687
+        },
+        {
+          "category": "SC",
+          "records": 18769
+        },
+        {
+          "category": "LA",
+          "records": 17481
+        },
+        {
+          "category": "MD",
+          "records": 13023
+        },
+        {
+          "category": "MI",
+          "records": 11882
+        },
+        {
+          "category": "OH",
+          "records": 11085
+        },
+        {
+          "category": "AZ",
+          "records": 10717
+        },
+        {
+          "category": "VA",
+          "records": 9994
+        },
+        {
+          "category": "TN",
+          "records": 9073
+        },
+        {
+          "category": "MA",
+          "records": 8062
+        },
+        {
+          "category": "NV",
+          "records": 7483
+        },
+        {
+          "category": "MO",
+          "records": 6637
+        },
+        {
+          "category": "WA",
+          "records": 6179
+        },
+        {
+          "category": "IN",
+          "records": 6069
+        },
+        {
+          "category": "WI",
+          "records": 5177
+        }
+      ]
+    },
+    "Submitted via": {
+      "distinct_values": 4,
+      "top_categories": [
+        {
+          "category": "Web",
+          "records": 664378
+        },
+        {
+          "category": "Phone",
+          "records": 1241
+        },
+        {
+          "category": "Referral",
+          "records": 1006
+        },
+        {
+          "category": "Postal mail",
+          "records": 515
+        }
+      ]
+    },
+    "Company": {
+      "distinct_values": 1588,
+      "top_categories": [
+        {
+          "category": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+          "records": 234895
+        },
+        {
+          "category": "Experian Information Solutions Inc.",
+          "records": 190197
+        },
+        {
+          "category": "EQUIFAX, INC.",
+          "records": 180191
+        },
+        {
+          "category": "LEXISNEXIS",
+          "records": 3165
+        },
+        {
+          "category": "CAPITAL ONE FINANCIAL CORPORATION",
+          "records": 3004
+        },
+        {
+          "category": "CL Holdings LLC",
+          "records": 2366
+        },
+        {
+          "category": "JPMORGAN CHASE & CO.",
+          "records": 2146
+        },
+        {
+          "category": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+          "records": 1998
+        },
+        {
+          "category": "CITIBANK, N.A.",
+          "records": 1876
+        },
+        {
+          "category": "Portfolio Recovery Associates, LLC",
+          "records": 1763
+        },
+        {
+          "category": "WELLS FARGO & COMPANY",
+          "records": 1754
+        },
+        {
+          "category": "Resurgent Capital Services L.P.",
+          "records": 1698
+        },
+        {
+          "category": "ENCORE CAPITAL GROUP INC.",
+          "records": 1678
+        },
+        {
+          "category": "SYNCHRONY FINANCIAL",
+          "records": 1274
+        },
+        {
+          "category": "Block, Inc.",
+          "records": 1273
+        },
+        {
+          "category": "Paypal Holdings, Inc",
+          "records": 1118
+        },
+        {
+          "category": "Chime Financial Inc",
+          "records": 1056
+        },
+        {
+          "category": "AMERICAN EXPRESS COMPANY",
+          "records": 884
+        },
+        {
+          "category": "NAVY FEDERAL CREDIT UNION",
+          "records": 809
+        },
+        {
+          "category": "CBC Companies, Inc.",
+          "records": 778
+        },
+        {
+          "category": "Fidelity National Information Services, Inc. (FNIS)",
+          "records": 732
+        },
+        {
+          "category": "Kriya Capital, LLC",
+          "records": 709
+        },
+        {
+          "category": "MOHELA",
+          "records": 675
+        },
+        {
+          "category": "Bread Financial Holdings, Inc.",
+          "records": 652
+        },
+        {
+          "category": "Affirm Holdings, Inc",
+          "records": 585
+        }
+      ]
+    }
+  },
+  "candidate_dataset": "data\\processed\\ml_candidate_timely_response.parquet",
+  "candidate_rows": 667140,
+  "candidate_timely_yes": 665937,
+  "candidate_timely_no": 1203
+}

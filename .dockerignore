@@ -1,0 +1,13 @@
+﻿.venv
+**/.venv
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+frontend/node_modules
+frontend/dist
+.git
+artifacts/backups
+data/processed
+data/raw
+data/external
+.env

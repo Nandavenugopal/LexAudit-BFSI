@@ -1,0 +1,54 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+backend/.auth/
+node_modules/
+dist/
+build/
+data/raw/*
+data/processed/*
+data/external/*
+data/narrative_nlp/
+artifacts/*
+!.gitkeep
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Local data and databases
+data/raw/
+data/processed/
+data/external/
+*.sqlite
+*.sqlite3
+*.db
+
+# Models and large generated artifacts
+artifacts/
+*.joblib
+*.pkl
+*.pt
+*.onnx
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db

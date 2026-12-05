@@ -1,0 +1,80 @@
+{
+  "project": "LexAudit-BFSI",
+  "experiment": "Timely response prediction",
+  "target": "Timely response? (Yes=1, No=0)",
+  "target_is_legal_violation": false,
+  "source_dataset": "data\\processed\\cfpb_august_2026.parquet",
+  "total_usable_records": 667140,
+  "split": {
+    "method": "chronological",
+    "train_rows": 466997,
+    "validation_rows": 100072,
+    "test_rows": 100071,
+    "train_start": "2026-08-01",
+    "train_end": "2026-08-21",
+    "validation_start": "2026-08-21",
+    "validation_end": "2026-08-26",
+    "test_start": "2026-08-26",
+    "test_end": "2026-08-31"
+  },
+  "baseline_test_metrics": {
+    "accuracy": 0.9991605959768565,
+    "balanced_accuracy": 0.5,
+    "precision": 0.9991605959768565,
+    "recall": 1.0,
+    "f1": 0.9995801217646882
+  },
+  "lightgbm_test_metrics": {
+    "accuracy": 0.9993804398876798,
+    "balanced_accuracy": 0.6428471415569739,
+    "precision": 0.9994002698785547,
+    "recall": 0.9999799973996619,
+    "f1": 0.9996900495920653,
+    "roc_auc": 0.9973588828452461,
+    "pr_auc": 0.9999977735966349
+  },
+  "best_iteration": 127,
+  "feature_importance": [
+    {
+      "feature": "received_day_of_week",
+      "importance": 1026
+    },
+    {
+      "feature": "company",
+      "importance": 566
+    },
+    {
+      "feature": "state",
+      "importance": 558
+    },
+    {
+      "feature": "sub_issue",
+      "importance": 445
+    },
+    {
+      "feature": "sub_product",
+      "importance": 377
+    },
+    {
+      "feature": "issue",
+      "importance": 292
+    },
+    {
+      "feature": "submitted_via",
+      "importance": 66
+    },
+    {
+      "feature": "product",
+      "importance": 19
+    },
+    {
+      "feature": "received_year",
+      "importance": 0
+    },
+    {
+      "feature": "received_month",
+      "importance": 0
+    }
+  ],
+  "model_file": "artifacts\\models\\timely_response_lightgbm.joblib"
+}

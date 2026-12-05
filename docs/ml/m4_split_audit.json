@@ -1,0 +1,56 @@
+{
+  "target_definition": "timely_response = No means untimely response (positive class 1); Yes means timely response (class 0).",
+  "prediction_time": "At CFPB complaint receipt, using only fields considered available at receipt.",
+  "excluded_fields": [
+    "date_sent_to_company",
+    "company_response_to_consumer",
+    "company_public_response",
+    "timely_response",
+    "complaint_id",
+    "zip_code",
+    "tags"
+  ],
+  "feature_fields": [
+    "product",
+    "sub_product",
+    "issue",
+    "sub_issue",
+    "company",
+    "state",
+    "submitted_via",
+    "date_received-derived year and month"
+  ],
+  "splits": [
+    {
+      "split": "train",
+      "start": "2011-12-01",
+      "end": "2023-12-31",
+      "records": 4505142,
+      "untimely": 55331,
+      "timely": 4449811,
+      "first_date": "2011-12-01 00:00:00",
+      "last_date": "2023-12-31 00:00:00"
+    },
+    {
+      "split": "validation",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "records": 2734251,
+      "untimely": 7718,
+      "timely": 2726533,
+      "first_date": "2024-01-01 00:00:00",
+      "last_date": "2024-12-31 00:00:00"
+    },
+    {
+      "split": "test",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "records": 5442923,
+      "untimely": 24509,
+      "timely": 5418414,
+      "first_date": "2025-01-01 00:00:00",
+      "last_date": "2025-12-31 00:00:00"
+    }
+  ],
+  "note": "2026 is not included in the proposed train/validation/test split. It remains a later-period holdout candidate. Split boundaries must be reviewed before training."
+}

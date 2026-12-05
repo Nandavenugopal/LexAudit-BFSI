@@ -1,0 +1,714 @@
+{
+  "project": "LexAudit-BFSI",
+  "milestone": "M3 - Exploratory Data Analysis",
+  "generated_at": "2026-11-27T19:36:25.830961",
+  "source": "data/processed/cfpb_full/chunk_*.parquet",
+  "dataset": {
+    "total_records": 19495305,
+    "unique_complaint_ids": 19495305,
+    "duplicate_id_rows": 0,
+    "earliest_date": "2011-12-01 00:00:00",
+    "latest_date": "2026-11-27 00:00:00",
+    "distinct_received_dates": 5474
+  },
+  "target_distribution": [
+    {
+      "target": "Yes",
+      "records": 19380199,
+      "percentage": 99.4096
+    },
+    {
+      "target": "No",
+      "records": 115106,
+      "percentage": 0.5904
+    }
+  ],
+  "missing_values": [
+    {
+      "column": "date_received",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "product",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "sub_product",
+      "missing_count": 235275,
+      "missing_percentage": 1.2068
+    },
+    {
+      "column": "issue",
+      "missing_count": 6,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "sub_issue",
+      "missing_count": 953592,
+      "missing_percentage": 4.8914
+    },
+    {
+      "column": "company_public_response",
+      "missing_count": 8707392,
+      "missing_percentage": 44.664
+    },
+    {
+      "column": "company",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "state",
+      "missing_count": 64098,
+      "missing_percentage": 0.3288
+    },
+    {
+      "column": "zip_code",
+      "missing_count": 3977,
+      "missing_percentage": 0.0204
+    },
+    {
+      "column": "tags",
+      "missing_count": 18652126,
+      "missing_percentage": 95.675
+    },
+    {
+      "column": "submitted_via",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "date_sent_to_company",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "company_response_to_consumer",
+      "missing_count": 21,
+      "missing_percentage": 0.0001
+    },
+    {
+      "column": "timely_response",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "complaint_id",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    }
+  ],
+  "yearly_records": [
+    {
+      "year": 2011,
+      "complaints": 2536,
+      "untimely": 251,
+      "timely": 2285,
+      "untimely_percentage": 9.8975
+    },
+    {
+      "year": 2012,
+      "complaints": 72368,
+      "untimely": 2507,
+      "timely": 69861,
+      "untimely_percentage": 3.4642
+    },
+    {
+      "year": 2013,
+      "complaints": 108214,
+      "untimely": 1265,
+      "timely": 106949,
+      "untimely_percentage": 1.169
+    },
+    {
+      "year": 2014,
+      "complaints": 152908,
+      "untimely": 3498,
+      "timely": 149410,
+      "untimely_percentage": 2.2877
+    },
+    {
+      "year": 2015,
+      "complaints": 168272,
+      "untimely": 4621,
+      "timely": 163651,
+      "untimely_percentage": 2.7461
+    },
+    {
+      "year": 2016,
+      "complaints": 191292,
+      "untimely": 6497,
+      "timely": 184795,
+      "untimely_percentage": 3.3964
+    },
+    {
+      "year": 2017,
+      "complaints": 242745,
+      "untimely": 6796,
+      "timely": 235949,
+      "untimely_percentage": 2.7996
+    },
+    {
+      "year": 2018,
+      "complaints": 257130,
+      "untimely": 4403,
+      "timely": 252727,
+      "untimely_percentage": 1.7124
+    },
+    {
+      "year": 2019,
+      "complaints": 277239,
+      "untimely": 4149,
+      "timely": 273090,
+      "untimely_percentage": 1.4965
+    },
+    {
+      "year": 2020,
+      "complaints": 444212,
+      "untimely": 4555,
+      "timely": 439657,
+      "untimely_percentage": 1.0254
+    },
+    {
+      "year": 2021,
+      "complaints": 495940,
+      "untimely": 6161,
+      "timely": 489779,
+      "untimely_percentage": 1.2423
+    },
+    {
+      "year": 2022,
+      "complaints": 800245,
+      "untimely": 5115,
+      "timely": 795130,
+      "untimely_percentage": 0.6392
+    },
+    {
+      "year": 2023,
+      "complaints": 1292041,
+      "untimely": 5513,
+      "timely": 1286528,
+      "untimely_percentage": 0.4267
+    },
+    {
+      "year": 2024,
+      "complaints": 2734251,
+      "untimely": 7718,
+      "timely": 2726533,
+      "untimely_percentage": 0.2823
+    },
+    {
+      "year": 2025,
+      "complaints": 5442923,
+      "untimely": 24509,
+      "timely": 5418414,
+      "untimely_percentage": 0.4503
+    },
+    {
+      "year": 2026,
+      "complaints": 6812989,
+      "untimely": 27548,
+      "timely": 6785441,
+      "untimely_percentage": 0.4043
+    }
+  ],
+  "product_top_20": [
+    {
+      "product": "Credit reporting or other personal consumer reports",
+      "complaints": 13799863,
+      "untimely": 14097,
+      "untimely_percentage": 0.1022
+    },
+    {
+      "product": "Credit reporting, credit repair services, or other personal consumer reports",
+      "complaints": 2163768,
+      "untimely": 8031,
+      "untimely_percentage": 0.3712
+    },
+    {
+      "product": "Debt collection",
+      "complaints": 1247852,
+      "untimely": 43997,
+      "untimely_percentage": 3.5258
+    },
+    {
+      "product": "Mortgage",
+      "complaints": 468529,
+      "untimely": 9205,
+      "untimely_percentage": 1.9647
+    },
+    {
+      "product": "Checking or savings account",
+      "complaints": 416708,
+      "untimely": 3899,
+      "untimely_percentage": 0.9357
+    },
+    {
+      "product": "Credit card",
+      "complaints": 366425,
+      "untimely": 2605,
+      "untimely_percentage": 0.7109
+    },
+    {
+      "product": "Credit card or prepaid card",
+      "complaints": 206356,
+      "untimely": 2432,
+      "untimely_percentage": 1.1785
+    },
+    {
+      "product": "Money transfer, virtual currency, or money service",
+      "complaints": 200248,
+      "untimely": 3380,
+      "untimely_percentage": 1.6879
+    },
+    {
+      "product": "Credit reporting",
+      "complaints": 140426,
+      "untimely": 291,
+      "untimely_percentage": 0.2072
+    },
+    {
+      "product": "Student loan",
+      "complaints": 137174,
+      "untimely": 15193,
+      "untimely_percentage": 11.0757
+    },
+    {
+      "product": "Vehicle loan or lease",
+      "complaints": 108863,
+      "untimely": 1987,
+      "untimely_percentage": 1.8252
+    },
+    {
+      "product": "Bank account or service",
+      "complaints": 86198,
+      "untimely": 2221,
+      "untimely_percentage": 2.5766
+    },
+    {
+      "product": "Payday loan, title loan, personal loan, or advance loan",
+      "complaints": 42982,
+      "untimely": 1946,
+      "untimely_percentage": 4.5275
+    },
+    {
+      "product": "Consumer Loan",
+      "complaints": 31559,
+      "untimely": 1195,
+      "untimely_percentage": 3.7866
+    },
+    {
+      "product": "Payday loan, title loan, or personal loan",
+      "complaints": 30614,
+      "untimely": 1575,
+      "untimely_percentage": 5.1447
+    },
+    {
+      "product": "Prepaid card",
+      "complaints": 24659,
+      "untimely": 1238,
+      "untimely_percentage": 5.0205
+    },
+    {
+      "product": "Debt or credit management",
+      "complaints": 11125,
+      "untimely": 972,
+      "untimely_percentage": 8.7371
+    },
+    {
+      "product": "Payday loan",
+      "complaints": 5528,
+      "untimely": 584,
+      "untimely_percentage": 10.5644
+    },
+    {
+      "product": "Money transfers",
+      "complaints": 5354,
+      "untimely": 146,
+      "untimely_percentage": 2.7269
+    },
+    {
+      "product": "Other financial service",
+      "complaints": 1056,
+      "untimely": 110,
+      "untimely_percentage": 10.4167
+    }
+  ],
+  "issue_top_20": [
+    {
+      "product": "Credit reporting or other personal consumer reports",
+      "issue": "Incorrect information on your report",
+      "complaints": 7904794,
+      "untimely": 7356,
+      "untimely_percentage": 0.0931
+    },
+    {
+      "product": "Credit reporting or other personal consumer reports",
+      "issue": "Improper use of your report",
+      "complaints": 3189559,
+      "untimely": 3301,
+      "untimely_percentage": 0.1035
+    },
+    {
+      "product": "Credit reporting or other personal consumer reports",
+      "issue": "Problem with a company's investigation into an existing problem",
+      "complaints": 2580119,
+      "untimely": 2291,
+      "untimely_percentage": 0.0888
+    },
+    {
+      "product": "Credit reporting, credit repair services, or other personal consumer reports",
+      "issue": "Incorrect information on your report",
+      "complaints": 1014584,
+      "untimely": 4225,
+      "untimely_percentage": 0.4164
+    },
+    {
+      "product": "Credit reporting, credit repair services, or other personal consumer reports",
+      "issue": "Problem with a credit reporting company's investigation into an existing problem",
+      "complaints": 577518,
+      "untimely": 1807,
+      "untimely_percentage": 0.3129
+    },
+    {
+      "product": "Credit reporting, credit repair services, or other personal consumer reports",
+      "issue": "Improper use of your report",
+      "complaints": 510337,
+      "untimely": 1418,
+      "untimely_percentage": 0.2779
+    },
+    {
+      "product": "Debt collection",
+      "issue": "Attempts to collect debt not owed",
+      "complaints": 509932,
+      "untimely": 12671,
+      "untimely_percentage": 2.4848
+    },
+    {
+      "product": "Checking or savings account",
+      "issue": "Managing an account",
+      "complaints": 243734,
+      "untimely": 2360,
+      "untimely_percentage": 0.9683
+    },
+    {
+      "product": "Debt collection",
+      "issue": "Written notification about debt",
+      "complaints": 239984,
+      "untimely": 5605,
+      "untimely_percentage": 2.3356
+    },
+    {
+      "product": "Debt collection",
+      "issue": "Took or threatened to take negative or legal action",
+      "complaints": 153442,
+      "untimely": 8151,
+      "untimely_percentage": 5.3121
+    },
+    {
+      "product": "Debt collection",
+      "issue": "False statements or representation",
+      "complaints": 129733,
+      "untimely": 4893,
+      "untimely_percentage": 3.7716
+    },
+    {
+      "product": "Mortgage",
+      "issue": "Trouble during payment process",
+      "complaints": 116799,
+      "untimely": 1872,
+      "untimely_percentage": 1.6028
+    },
+    {
+      "product": "Mortgage",
+      "issue": "Loan modification,collection,foreclosure",
+      "complaints": 112294,
+      "untimely": 2139,
+      "untimely_percentage": 1.9048
+    },
+    {
+      "product": "Credit reporting",
+      "issue": "Incorrect information on credit report",
+      "complaints": 102681,
+      "untimely": 213,
+      "untimely_percentage": 0.2074
+    },
+    {
+      "product": "Debt collection",
+      "issue": "Communication tactics",
+      "complaints": 79479,
+      "untimely": 3965,
+      "untimely_percentage": 4.9887
+    },
+    {
+      "product": "Mortgage",
+      "issue": "Loan servicing, payments, escrow account",
+      "complaints": 77308,
+      "untimely": 1486,
+      "untimely_percentage": 1.9222
+    },
+    {
+      "product": "Money transfer, virtual currency, or money service",
+      "issue": "Other transaction problem",
+      "complaints": 73033,
+      "untimely": 575,
+      "untimely_percentage": 0.7873
+    },
+    {
+      "product": "Credit card",
+      "issue": "Problem with a purchase shown on your statement",
+      "complaints": 69341,
+      "untimely": 483,
+      "untimely_percentage": 0.6966
+    },
+    {
+      "product": "Student loan",
+      "issue": "Dealing with your lender or servicer",
+      "complaints": 68042,
+      "untimely": 10063,
+      "untimely_percentage": 14.7894
+    },
+    {
+      "product": "Mortgage",
+      "issue": "Struggling to pay mortgage",
+      "complaints": 65950,
+      "untimely": 839,
+      "untimely_percentage": 1.2722
+    }
+  ],
+  "company_top_20": [
+    {
+      "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+      "complaints": 5391285,
+      "untimely": 324,
+      "untimely_percentage": 0.006
+    },
+    {
+      "company": "EQUIFAX, INC.",
+      "complaints": 5178671,
+      "untimely": 1776,
+      "untimely_percentage": 0.0343
+    },
+    {
+      "company": "Experian Information Solutions Inc.",
+      "complaints": 4871358,
+      "untimely": 93,
+      "untimely_percentage": 0.0019
+    },
+    {
+      "company": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+      "complaints": 192504,
+      "untimely": 4462,
+      "untimely_percentage": 2.3179
+    },
+    {
+      "company": "JPMORGAN CHASE & CO.",
+      "complaints": 181279,
+      "untimely": 96,
+      "untimely_percentage": 0.053
+    },
+    {
+      "company": "CAPITAL ONE FINANCIAL CORPORATION",
+      "complaints": 179649,
+      "untimely": 88,
+      "untimely_percentage": 0.049
+    },
+    {
+      "company": "WELLS FARGO & COMPANY",
+      "complaints": 179241,
+      "untimely": 3812,
+      "untimely_percentage": 2.1267
+    },
+    {
+      "company": "CITIBANK, N.A.",
+      "complaints": 146898,
+      "untimely": 371,
+      "untimely_percentage": 0.2526
+    },
+    {
+      "company": "SYNCHRONY FINANCIAL",
+      "complaints": 86938,
+      "untimely": 705,
+      "untimely_percentage": 0.8109
+    },
+    {
+      "company": "LEXISNEXIS",
+      "complaints": 76174,
+      "untimely": 679,
+      "untimely_percentage": 0.8914
+    },
+    {
+      "company": "Resurgent Capital Services L.P.",
+      "complaints": 75828,
+      "untimely": 14,
+      "untimely_percentage": 0.0185
+    },
+    {
+      "company": "Block, Inc.",
+      "complaints": 73970,
+      "untimely": 995,
+      "untimely_percentage": 1.3451
+    },
+    {
+      "company": "ENCORE CAPITAL GROUP INC.",
+      "complaints": 71620,
+      "untimely": 31,
+      "untimely_percentage": 0.0433
+    },
+    {
+      "company": "Portfolio Recovery Associates, LLC",
+      "complaints": 69723,
+      "untimely": 722,
+      "untimely_percentage": 1.0355
+    },
+    {
+      "company": "AMERICAN EXPRESS COMPANY",
+      "complaints": 62286,
+      "untimely": 146,
+      "untimely_percentage": 0.2344
+    },
+    {
+      "company": "CBC Companies, Inc.",
+      "complaints": 61327,
+      "untimely": 12,
+      "untimely_percentage": 0.0196
+    },
+    {
+      "company": "CL Holdings LLC",
+      "complaints": 59769,
+      "untimely": 9,
+      "untimely_percentage": 0.0151
+    },
+    {
+      "company": "U.S. BANCORP",
+      "complaints": 51447,
+      "untimely": 91,
+      "untimely_percentage": 0.1769
+    },
+    {
+      "company": "NAVY FEDERAL CREDIT UNION",
+      "complaints": 51238,
+      "untimely": 10,
+      "untimely_percentage": 0.0195
+    },
+    {
+      "company": "Bread Financial Holdings, Inc.",
+      "complaints": 50656,
+      "untimely": 4,
+      "untimely_percentage": 0.0079
+    }
+  ],
+  "categorical_cardinality": [
+    {
+      "column": "product",
+      "unique_values": 21
+    },
+    {
+      "column": "sub_product",
+      "unique_values": 86
+    },
+    {
+      "column": "issue",
+      "unique_values": 179
+    },
+    {
+      "column": "sub_issue",
+      "unique_values": 272
+    },
+    {
+      "column": "company",
+      "unique_values": 8234
+    },
+    {
+      "column": "state",
+      "unique_values": 63
+    },
+    {
+      "column": "submitted_via",
+      "unique_values": 6
+    },
+    {
+      "column": "tags",
+      "unique_values": 3
+    }
+  ],
+  "leakage_assessment": [
+    {
+      "field": "timely_response",
+      "assessment": "TARGET",
+      "reason": "This is the candidate historical outcome label. Never use it as an input feature."
+    },
+    {
+      "field": "date_sent_to_company",
+      "assessment": "EXCLUDE FROM INTAKE MODEL",
+      "reason": "A routing/processing date that may only be known after complaint submission."
+    },
+    {
+      "field": "company_response_to_consumer",
+      "assessment": "EXCLUDE FROM INTAKE MODEL",
+      "reason": "Records the company's response outcome and is not available at complaint intake."
+    },
+    {
+      "field": "company_public_response",
+      "assessment": "EXCLUDE FROM INTAKE MODEL",
+      "reason": "A response-related field recorded during or after complaint processing."
+    },
+    {
+      "field": "complaint_id",
+      "assessment": "EXCLUDE",
+      "reason": "Identifier, not a legitimate predictive feature."
+    },
+    {
+      "field": "date_received",
+      "assessment": "CONDITIONAL FEATURE",
+      "reason": "Available at intake; derive calendar features only, and validate temporal drift."
+    },
+    {
+      "field": "product",
+      "assessment": "POTENTIAL INTAKE FEATURE",
+      "reason": "Complaint classification field; confirm its availability at prediction time."
+    },
+    {
+      "field": "sub_product",
+      "assessment": "POTENTIAL INTAKE FEATURE",
+      "reason": "Complaint classification field; audit missingness and category drift."
+    },
+    {
+      "field": "issue",
+      "assessment": "POTENTIAL INTAKE FEATURE",
+      "reason": "Complaint classification field; confirm intake-time availability."
+    },
+    {
+      "field": "sub_issue",
+      "assessment": "POTENTIAL INTAKE FEATURE",
+      "reason": "Complaint classification field; audit missingness and category drift."
+    },
+    {
+      "field": "company",
+      "assessment": "CONDITIONAL FEATURE",
+      "reason": "Potentially available at intake, but may create company memorization and historical drift."
+    },
+    {
+      "field": "state",
+      "assessment": "CONDITIONAL FEATURE",
+      "reason": "Geographic information; assess privacy, fairness and subgroup performance."
+    },
+    {
+      "field": "zip_code",
+      "assessment": "EXCLUDE INITIALLY",
+      "reason": "Fine-grained geographic information introduces privacy and geographic-bias concerns."
+    },
+    {
+      "field": "tags",
+      "assessment": "EXCLUDE PENDING PROVENANCE",
+      "reason": "Timing and meaning of tags are not established; do not assume they are available at intake."
+    },
+    {
+      "field": "submitted_via",
+      "assessment": "CONDITIONAL FEATURE",
+      "reason": "Submission channel may be known at intake; confirm source semantics."
+    }
+  ]
+}

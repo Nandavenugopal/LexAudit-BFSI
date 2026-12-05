@@ -1,0 +1,16 @@
+field,assessment,reason
+timely_response,TARGET,This is the candidate historical outcome label. Never use it as an input feature.
+date_sent_to_company,EXCLUDE FROM INTAKE MODEL,A routing/processing date that may only be known after complaint submission.
+company_response_to_consumer,EXCLUDE FROM INTAKE MODEL,Records the company's response outcome and is not available at complaint intake.
+company_public_response,EXCLUDE FROM INTAKE MODEL,A response-related field recorded during or after complaint processing.
+complaint_id,EXCLUDE,"Identifier, not a legitimate predictive feature."
+date_received,CONDITIONAL FEATURE,"Available at intake; derive calendar features only, and validate temporal drift."
+product,POTENTIAL INTAKE FEATURE,Complaint classification field; confirm its availability at prediction time.
+sub_product,POTENTIAL INTAKE FEATURE,Complaint classification field; audit missingness and category drift.
+issue,POTENTIAL INTAKE FEATURE,Complaint classification field; confirm intake-time availability.
+sub_issue,POTENTIAL INTAKE FEATURE,Complaint classification field; audit missingness and category drift.
+company,CONDITIONAL FEATURE,"Potentially available at intake, but may create company memorization and historical drift."
+state,CONDITIONAL FEATURE,"Geographic information; assess privacy, fairness and subgroup performance."
+zip_code,EXCLUDE INITIALLY,Fine-grained geographic information introduces privacy and geographic-bias concerns.
+tags,EXCLUDE PENDING PROVENANCE,Timing and meaning of tags are not established; do not assume they are available at intake.
+submitted_via,CONDITIONAL FEATURE,Submission channel may be known at intake; confirm source semantics.

@@ -1,0 +1,16 @@
+column,missing_count,missing_percentage
+tags,18652126,95.675
+company_public_response,8707392,44.664
+sub_issue,953592,4.8914
+sub_product,235275,1.2068
+state,64098,0.3288
+zip_code,3977,0.0204
+company_response_to_consumer,21,0.0001
+company,0,0.0
+issue,6,0.0
+date_received,0,0.0
+product,0,0.0
+submitted_via,0,0.0
+date_sent_to_company,0,0.0
+timely_response,0,0.0
+complaint_id,0,0.0
